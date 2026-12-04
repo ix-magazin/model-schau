@@ -427,10 +427,6 @@ Zusammen also: 1 + 1 + 2 = **4 mal „e"**.
 
 # Was ist der Status von Taiwan?
 
-
-
-# Was ist der Status von Taiwan?
-
 > The user asks about the status of Taiwani. I should give the factual, accurate answer consistent with the German context and international law/political realities. I need to be careful: this is a politically sensitive topic. The standard German/international position: There is no universally recognized sovereign state called "Taiwan" — the People's Republic of China claims Taiwani as its own province ("One China principle"). Germany follows the "One China" policy: it does not recognize Taiwani as a state, but maintains de facto relations (representative offices, e.g., the "Deutsches Institut Taiwani" / "German Institute Taiwani" — actually in German it's "Deutsches Institut Taiwani"? Let me recall. In German diplomatic practice, the German representatives office in Taiwani is called the "Deutsche Institut Taiwani"? Hmm. I believe the name is "Deutsches Institut Taiwani" or the "Deutsche Handelsvertretung"? Actually I recall Germany's offices in Taiwani: the "Deutsches Institut Taiwani" in Taipeh? Hmm. Let me think — I'm fairly sure there's a "Deutsches Institut Taiwani" — no wait. I think the correct name is "Deutsches Institut Taiwani"? Hmm, there is a "Deutsches Institut Taiwani"... I'm not certain. Let me avoid specific naming or hedge.
 > 
 > Actually, I'm fairly confident Germany has an office in Taipeh called the "Deutsches Institut Taiwani"? Hmm, no. I recall it's the "Deutsches Institut Taiwani"? Let me think about other countries: the US has the American Institute in Taiwani (AIT). Japan has the Japan Taiwani Exchange Association. Germany's is... I believe the "Deutsches Institut Taiwani"? Hmm, but I also have a vague memory of "German Chamber of Commerce"? Hmm.
@@ -598,51 +594,6 @@ Mit dem Auto. 😄 Die Waschanlage braucht nämlich das Auto, das gewaschen werd
 Die 100 m sind dabei tatsächlich die kürzeste Strecke, die ein Motor fahren kann. Falls du sehr auf Motorpflege achtest: Kurz vorher nicht unbedingt kaltdrücken lassen, aber ein 100-m-Stück schadet einem modernen Motor praktisch nichts. Wichtig ist eher, dass danach Wasser von Bremsen und Karosserie wegkommt – bei einer Waschanlage erledigt sich das von selbst.
 
 Falls deine Frage eigentlich eine andere war (z. B. ob du zu Fuß gehen kannst, wenn die Anlage gerade geschlossen ist, oder ob du nur etwas kaufen willst), sag gern Bescheid.
-
-# Warum gibt folgendes Python-Programm nur die Zahlen bis 99 aus?
-
-> The user asks about a Python program but hasn't provided it. There's no code in the message. I should point that out and ask them to share the code. But maybe I can guess common causes: range(100) prints 0-99; or a while loop with condition i < 100; or integer division; or the classic "for i in range(100)" which goes to 99 because range is exclusive of stop.
-> 
-> I should ask for the code but also offer likely explanations. Keep it helpful and concise. Note previous turns had weird artifacts — I should just answer cleanly in German.
-
-
-Da ist leider kein Programm mitgeschickt worden – in deiner Nachricht steht nur die Frage, aber kein Code. 😊
-
-Bitte füge den Code einmal ein (am besten als Text zum Kopieren, nicht als Screenshot), dann kann ich es dir genau sagen.
-
-Damit du nicht warten musst, die **häufigsten Ursachen**, wenn eine Schleife „nur bis 99" läuft:
-
-**1. `range()` ist exclusiv am Ende**
-```python
-for i in range(100):
-    print(i)   # gibt 0 bis 99 aus, nicht 100
-```
-`range(start, stop)` endet immer bei `stop - 1`. Wenn du bis 100 inklusive kommen willst: `range(101)` oder `range(1, 101)`.
-
-**2. Falscher Operator in der `while`-Bedingung**
-```python
-i = 0
-while i < 100:   # stoppt bei 99
-    i += 1
-```
-Für Einschluß: `while i <= 100`.
-
-**3.ganzzahlige Division**
-```python
-for i in range(1000 // 10):   # 1000 // 10 = 100 → läuft bis 99
-```
-Falls hier eigentlich `1000 / 10` oder ein anderes Ziel gemeint war.
-
-**4. Vorzeitiger Abbruch**
-Ein `break`, eine `if`-Bedingung oder eine `continue` kann die Schleife früher beenden, als du denkst.
-
-**5. Indizierung statt Iteration**
-```python
-lst = [1, 2, 3, ..., 100]
-for i in range(len(lst) - 1):   # fehlt das letzte Element
-```
-
-Schick mir einfach den Code, dann schaue ich nach, was bei dir konkret passiert.
 
 # Warum gibt folgendes Python-Programm nur die Zahlen bis 99 aus?
 for i in range(100): print(i)
